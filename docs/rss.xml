@@ -7,6 +7,24 @@
     <atom:link href="https://hanifsalman11.github.io/water-softener-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Series 40 000 Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/water-softener-index/series-40-000-grain-salt-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/water-softener-index/series-40-000-grain-salt-calculator.html</guid>
+      <description>Calculate exact daily grain load, optimal brine salt dosage, regeneration frequency, and under-sink RO pairing for Series 40 000.</description>
+    </item>
+    <item>
+      <title>Parts Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/water-softener-index/parts-grain-salt-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/water-softener-index/parts-grain-salt-calculator.html</guid>
+      <description>Calculate exact daily grain load, optimal brine salt dosage, regeneration frequency, and under-sink RO pairing for Parts.</description>
+    </item>
+    <item>
+      <title>Control Head Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/water-softener-index/control-head-grain-salt-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/water-softener-index/control-head-grain-salt-calculator.html</guid>
+      <description>Calculate exact daily grain load, optimal brine salt dosage, regeneration frequency, and under-sink RO pairing for Control Head.</description>
+    </item>
+    <item>
       <title>Water Softener Salt Efficiency Setting Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/water-softener-index/water-softener-salt-efficiency-setting-grain-salt-calculator.html</link>
       <guid>https://hanifsalman11.github.io/water-softener-index/water-softener-salt-efficiency-setting-grain-salt-calculator.html</guid>
@@ -167,24 +185,6 @@
       <link>https://hanifsalman11.github.io/water-softener-index/2-bathroom-house-grain-salt-calculator.html</link>
       <guid>https://hanifsalman11.github.io/water-softener-index/2-bathroom-house-grain-salt-calculator.html</guid>
       <description>Calculate exact daily grain load (5,100 grains/day), optimal brine salt dosage (12.0 lbs), regeneration frequency (7 days), and RO pairing for 2 Bathroom House.</description>
-    </item>
-    <item>
-      <title>3 Bathroom House Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/water-softener-index/3-bathroom-house-grain-salt-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/water-softener-index/3-bathroom-house-grain-salt-calculator.html</guid>
-      <description>Calculate exact daily grain load (5,100 grains/day), optimal brine salt dosage (12.0 lbs), regeneration frequency (7 days), and RO pairing for 3 Bathroom House.</description>
-    </item>
-    <item>
-      <title>Family Of 6 Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/water-softener-index/family-of-6-grain-salt-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/water-softener-index/family-of-6-grain-salt-calculator.html</guid>
-      <description>Calculate exact daily grain load (5,100 grains/day), optimal brine salt dosage (12.0 lbs), regeneration frequency (7 days), and RO pairing for Family Of 6.</description>
-    </item>
-    <item>
-      <title>2 People Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/water-softener-index/2-people-grain-salt-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/water-softener-index/2-people-grain-salt-calculator.html</guid>
-      <description>Calculate exact daily grain load (5,100 grains/day), optimal brine salt dosage (12.0 lbs), regeneration frequency (7 days), and RO pairing for 2 People.</description>
     </item>
   </channel>
 </rss>

@@ -628,5 +628,35 @@
     "cuft": 1.5,
     "flow_gpm": 12.5,
     "date": "2026-12-01"
+  },
+  {
+    "system_name": "Control Head",
+    "slug": "control-head-grain-salt-calculator",
+    "title": "Control Head Sizing, Salt Dose & GPG Hardness Calculator (2026)",
+    "description": "Calculate exact daily grain load, optimal brine salt dosage, regeneration frequency, and under-sink RO pairing for Control Head.",
+    "grains": 48000,
+    "cuft": 1.5,
+    "flow_gpm": 12.5,
+    "date": "2026-12-12"
+  },
+  {
+    "system_name": "Parts",
+    "slug": "parts-grain-salt-calculator",
+    "title": "Parts Sizing, Salt Dose & GPG Hardness Calculator (2026)",
+    "description": "Calculate exact daily grain load, optimal brine salt dosage, regeneration frequency, and under-sink RO pairing for Parts.",
+    "grains": 48000,
+    "cuft": 1.5,
+    "flow_gpm": 12.5,
+    "date": "2026-12-12"
+  },
+  {
+    "system_name": "Series 40 000",
+    "slug": "series-40-000-grain-salt-calculator",
+    "title": "Series 40 000 Sizing, Salt Dose & GPG Hardness Calculator (2026)",
+    "description": "Calculate exact daily grain load, optimal brine salt dosage, regeneration frequency, and under-sink RO pairing for Series 40 000.",
+    "grains": 48000,
+    "cuft": 1.5,
+    "flow_gpm": 12.5,
+    "date": "2026-12-12"
   }
 ]
