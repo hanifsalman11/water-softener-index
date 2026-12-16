@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/water-softener-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Water Softener System Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/water-softener-index/water-softener-system-grain-salt-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/water-softener-index/water-softener-system-grain-salt-calculator.html</guid>
+      <description>Calculate exact daily grain load (5,100 grains/day), optimal brine salt dosage (12.0 lbs), regeneration frequency (7 days), and RO pairing for Water Softener System.</description>
+    </item>
+    <item>
       <title>Series 40 000 Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/water-softener-index/series-40-000-grain-salt-calculator.html</link>
       <guid>https://hanifsalman11.github.io/water-softener-index/series-40-000-grain-salt-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/water-softener-index/4-people-grain-salt-calculator.html</link>
       <guid>https://hanifsalman11.github.io/water-softener-index/4-people-grain-salt-calculator.html</guid>
       <description>Calculate exact daily grain load (5,100 grains/day), optimal brine salt dosage (12.0 lbs), regeneration frequency (7 days), and RO pairing for 4 People.</description>
-    </item>
-    <item>
-      <title>2 Bathroom House Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/water-softener-index/2-bathroom-house-grain-salt-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/water-softener-index/2-bathroom-house-grain-salt-calculator.html</guid>
-      <description>Calculate exact daily grain load (5,100 grains/day), optimal brine salt dosage (12.0 lbs), regeneration frequency (7 days), and RO pairing for 2 Bathroom House.</description>
     </item>
   </channel>
 </rss>

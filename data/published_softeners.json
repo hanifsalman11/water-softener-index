@@ -658,5 +658,15 @@
     "cuft": 1.5,
     "flow_gpm": 12.5,
     "date": "2026-12-12"
+  },
+  {
+    "system_name": "Water Softener System",
+    "slug": "water-softener-system-grain-salt-calculator",
+    "title": "Water Softener System Sizing, Salt Dose & GPG Hardness Calculator (2026)",
+    "description": "Calculate exact daily grain load (5,100 grains/day), optimal brine salt dosage (12.0 lbs), regeneration frequency (7 days), and RO pairing for Water Softener System.",
+    "grains": 48000,
+    "cuft": 1.5,
+    "flow_gpm": 12.5,
+    "date": "2026-12-16"
   }
 ]
