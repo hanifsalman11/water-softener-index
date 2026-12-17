@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/water-softener-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Rebuild Kit Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/water-softener-index/rebuild-kit-grain-salt-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/water-softener-index/rebuild-kit-grain-salt-calculator.html</guid>
+      <description>Calculate exact daily grain load (5,100 grains/day), optimal brine salt dosage (12.0 lbs), regeneration frequency (7 days), and RO pairing for Rebuild Kit.</description>
+    </item>
+    <item>
       <title>Vs 5800 Sxt Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/water-softener-index/vs-5800-sxt-grain-salt-calculator.html</link>
       <guid>https://hanifsalman11.github.io/water-softener-index/vs-5800-sxt-grain-salt-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/water-softener-index/my-house-grain-salt-calculator.html</link>
       <guid>https://hanifsalman11.github.io/water-softener-index/my-house-grain-salt-calculator.html</guid>
       <description>Calculate exact daily grain load (5,100 grains/day), optimal brine salt dosage (12.0 lbs), regeneration frequency (7 days), and RO pairing for My House.</description>
-    </item>
-    <item>
-      <title>3 People Sizing, Salt Dose & GPG Hardness Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/water-softener-index/3-people-grain-salt-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/water-softener-index/3-people-grain-salt-calculator.html</guid>
-      <description>Calculate exact daily grain load (5,100 grains/day), optimal brine salt dosage (12.0 lbs), regeneration frequency (7 days), and RO pairing for 3 People.</description>
     </item>
   </channel>
 </rss>
