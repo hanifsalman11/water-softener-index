@@ -668,5 +668,15 @@
     "cuft": 1.5,
     "flow_gpm": 12.5,
     "date": "2026-12-16"
+  },
+  {
+    "system_name": "Vs 5800 Sxt",
+    "slug": "vs-5800-sxt-grain-salt-calculator",
+    "title": "Vs 5800 Sxt Sizing, Salt Dose & GPG Hardness Calculator (2026)",
+    "description": "Calculate exact daily grain load, optimal brine salt dosage, regeneration frequency, and under-sink RO pairing for Vs 5800 Sxt.",
+    "grains": 48000,
+    "cuft": 1.5,
+    "flow_gpm": 12.5,
+    "date": "2026-12-17"
   }
 ]
